@@ -4,4 +4,4 @@ It is currently available in two forms:
 * [Simstock Python library](https://github.com/UCL/simstock)
 * [Simstock QGIS Plugin](https://plugins.qgis.org/plugins/simstock_qgis/)
 
-The Simstock documentation is available [here](https://simstock.readthedocs.io/en/latest/index.html).
+The Simstock documentation for both versions is available [here](https://simstock.readthedocs.io/en/latest/index.html).
